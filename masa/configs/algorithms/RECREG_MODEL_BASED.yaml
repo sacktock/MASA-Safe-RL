@@ -148,5 +148,4 @@ MiniPacman:
   horizon: 20
   safety_prob: 0.01
   cost_coef: 10.0
-  boltzmann_temp: 0.02
   backup_temp: 0.0
