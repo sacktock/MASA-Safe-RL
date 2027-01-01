@@ -2860,16 +2860,16 @@ wheels = [
 
 [[package]]
 name = "pettingzoo"
-version = "1.27.0"
+version = "1.28.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "gymnasium" },
     { name = "numpy" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e5/14/2c089f488135e699db7d473490b6ceb84df5b470b4bc64f435d9b42041e9/pettingzoo-1.27.0.tar.gz", hash = "sha256:d61210fff2ba59f54e191796dc8b16b37d201137b28882f4c96dd7121a749033", size = 472105, upload-time = "2026-08-13T18:02:41.809Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7c/6c/bcb5da8fd3d6f63a9a75f93ba119378c41ba60275dbfda6b3a388fec055d/pettingzoo-1.28.0.tar.gz", hash = "sha256:5e0b763c7d270c7b72028ffee41501dc7b386bb21c6590a84e501edbae811580", size = 503571, upload-time = "2026-11-30T02:46:13.876Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7b/1f/ff1bebbe1fc168b6435b482a34d9757249c9da1b14ebc61868cc19998cca/pettingzoo-1.27.0-py3-none-any.whl", hash = "sha256:075a6ab7c32d32d9a674f1af395010198bf09c172341aa38fa5415461601ac61", size = 668492, upload-time = "2026-08-13T18:02:40.528Z" },
+    { url = "https://files.pythonhosted.org/packages/10/9a/f6d6100650fe81c9a657329fccabeaf94e8e1360936cd6aeb2d044104c31/pettingzoo-1.28.0-py3-none-any.whl", hash = "sha256:0fb11a6c708061e50e1f588440e5a3335e437bee3ae9eaf490afa830d50431b0", size = 712086, upload-time = "2026-11-30T02:46:12.573Z" },
 ]
 
 [[package]]
